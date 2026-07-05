@@ -18,7 +18,7 @@ export default function HomePage() {
       description="Premium ground transportation, airport transfers, corporate events, and security services across Lagos, Benin City, and Abuja. Trusted by executives and institutions."
       primaryButton={{
         text: "Book Your Service Today",
-        href: "https://wa.me/2349015438198",
+        href: "#contact",
       }}
       secondaryButton={{
         text: "Our Services",
