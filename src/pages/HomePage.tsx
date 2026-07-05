@@ -14,7 +14,7 @@ export default function HomePage() {
     <SectionErrorBoundary name="hero">
           <HeroSplit
       tag="PREMIUM CONCIERGE & TRANSPORT"
-      title="Luxury Transportation & Concierge Services, Flawlessly Executed"
+      title="LUXURY TRANSPORTATION & CONCIERGE SERVICES, FLAWLESSLY EXECUTED"
       description="Premium ground transportation, airport transfers, corporate events, and security services across Lagos, Benin City, and Abuja. Trusted by executives and institutions."
       primaryButton={{
         text: "Book Your Service Today",
@@ -24,7 +24,7 @@ export default function HomePage() {
         text: "Our Services",
         href: "#services",
       }}
-      imageSrc="http://img.b2bpic.net/free-photo/young-woman-travelling-by-electric-car_1303-21182.jpg"
+      imageSrc="https://storage.googleapis.com/webild/users/user_3Fxzgg7Jy3GsVoCHwqXLBATP6u3/uploaded-1783213884329-fgvzgtkt.jpg"
       textAnimation="slide-up"
     />
     </SectionErrorBoundary>
@@ -33,7 +33,7 @@ export default function HomePage() {
   <div id="about" data-section="about">
     <SectionErrorBoundary name="about">
           <AboutText
-      title="Providing Discretion, Punctuality, and White-Glove Service to the Most Discerning Clients."
+      title="PROVIDING DISCRETION, PUNCTUALITY, AND WHITE-GLOVE SERVICE TO THE MOST DISCERNING CLIENTS."
       textAnimation="slide-up"
     />
     </SectionErrorBoundary>
@@ -43,23 +43,23 @@ export default function HomePage() {
     <SectionErrorBoundary name="services">
           <FeaturesRevealCards
       tag="OUR SERVICES"
-      title="Comprehensive Luxury Solutions"
+      title="COMPREHENSIVE LUXURY SOLUTIONS"
       description="Tailored transportation and concierge services for every specific requirement."
       items={[
         {
           title: "Interstate Travel",
           description: "Seamless, secure, and comfortable travel across major Nigerian states.",
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-shot-light-blue-interior-car-including-seats-steering-wheel_181624-12623.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3Fxzgg7Jy3GsVoCHwqXLBATP6u3/uploaded-1783214264653-qrhkmljt.jpg",
         },
         {
           title: "Corporate Events",
           description: "Flawless logistics support for high-stakes corporate functions and events.",
-          imageSrc: "http://img.b2bpic.net/free-photo/layered-glasses-with-shampagne_8353-9952.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3Fxzgg7Jy3GsVoCHwqXLBATP6u3/uploaded-1783213910943-hjqw5ax1.jpg",
         },
         {
           title: "Security & Protection",
           description: "Vetted and professional security-conscious transportation for peace of mind.",
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-guard-men-team-work_23-2148404057.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3Fxzgg7Jy3GsVoCHwqXLBATP6u3/uploaded-1783213869716-q94buggy.jpg",
         },
       ]}
       textAnimation="slide-up"
@@ -173,7 +173,7 @@ export default function HomePage() {
       text="Experience the apex of luxury. Book your professional transport now."
       primaryButton={{
         text: "+234 901 543 8198",
-        href: "tel:+2349015438198",
+        href: "",
       }}
       secondaryButton={{
         text: "Email Us",
