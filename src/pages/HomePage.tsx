@@ -14,7 +14,7 @@ export default function HomePage() {
     <SectionErrorBoundary name="hero">
           <HeroSplit
       tag="PREMIUM CONCIERGE & TRANSPORT"
-      title="Luxury TRANSPORTATION & CONCIERGE SERVICES, FLAWLESSLY EXECUTED"
+      title=""
       description="Premium ground transportation, airport transfers, corporate events, and security services across Lagos, Benin City, and Abuja. Trusted by executives and institutions."
       primaryButton={{
         text: "Book Your Service Today",
