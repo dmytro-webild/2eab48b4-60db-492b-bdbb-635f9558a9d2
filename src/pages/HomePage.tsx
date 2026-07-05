@@ -14,7 +14,7 @@ export default function HomePage() {
     <SectionErrorBoundary name="hero">
           <HeroSplit
       tag="PREMIUM CONCIERGE & TRANSPORT"
-      title="Luxury TRANSPORTATION & CONCIERGE SERVICES, FLAWLESSLY EXECUTED"
+      title="LUXURY TRANSPORTATION & CONCIERGE SERVICES, FLAWLESSLY EXECUTED"
       description="Premium ground transportation, airport transfers, corporate events, and security services across Lagos, Benin City, and Abuja. Trusted by executives and institutions."
       primaryButton={{
         text: "Book Your Service Today",
@@ -24,7 +24,7 @@ export default function HomePage() {
         text: "Our Services",
         href: "#services",
       }}
-      imageSrc="https://storage.googleapis.com/webild/users/user_3Fxzgg7Jy3GsVoCHwqXLBATP6u3/uploaded-1783215828203-aj56kiyp.jpg"
+      imageSrc="https://storage.googleapis.com/webild/users/user_3Fxzgg7Jy3GsVoCHwqXLBATP6u3/uploaded-1783213884329-fgvzgtkt.jpg"
       textAnimation="slide-up"
     />
     </SectionErrorBoundary>
@@ -49,12 +49,12 @@ export default function HomePage() {
         {
           title: "Interstate Travel",
           description: "Seamless, secure, and comfortable travel across major Nigerian states.",
-          imageSrc: "https://storage.googleapis.com/webild/users/user_3Fxzgg7Jy3GsVoCHwqXLBATP6u3/uploaded-1783215919299-zx5e7zq9.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3Fxzgg7Jy3GsVoCHwqXLBATP6u3/uploaded-1783214264653-qrhkmljt.jpg",
         },
         {
           title: "Corporate Events",
           description: "Flawless logistics support for high-stakes corporate functions and events.",
-          imageSrc: "https://storage.googleapis.com/webild/users/user_3Fxzgg7Jy3GsVoCHwqXLBATP6u3/uploaded-1783215930750-dcjmhttn.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3Fxzgg7Jy3GsVoCHwqXLBATP6u3/uploaded-1783213910943-hjqw5ax1.jpg",
         },
         {
           title: "Security & Protection",
