@@ -33,7 +33,7 @@ export default function HomePage() {
   <div id="about" data-section="about">
     <SectionErrorBoundary name="about">
           <AboutText
-      title="Providing Discretion, Punctuality, and White-Glove Service To The Most Discerning Clients."
+      title="PROVIDING DISCRETION, PUNCTUALITY, AND WHITE-GLOVE SERVICE TO THE MOST DISCERNING CLIENTS."
       textAnimation="slide-up"
     />
     </SectionErrorBoundary>
